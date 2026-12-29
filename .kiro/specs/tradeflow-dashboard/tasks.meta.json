@@ -1,0 +1,417 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "Initialise Vite + React-TS project, install runtime and dev dependencies, configure npm scripts, create db.json, configure vite.config.ts with proxy and Vitest settings, create src/setupTests.ts": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551504538
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551516070
+      }
+    ],
+    "Create `src/types/trade.ts` with Trade, TradeStatus, KpiCounts, and DailyVolume interfaces": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551504855
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551523801
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551572273
+      }
+    ],
+    "Generate 180 trades across 5 statuses and 14 calendar days, write to db.json": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551505221
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551583164
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551863962
+      }
+    ],
+    "Assert ≤200 trades, all 5 statuses present, ≥7 distinct dates": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551505582
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551875307
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551977787
+      }
+    ],
+    "Create `src/api/tradesApi.ts` with `fetchTrades()` calling GET /trades": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551505956
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551871591
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551978561
+      }
+    ],
+    "Implement both functions per the design": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551506261
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551986593
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552098479
+      }
+    ],
+    "Property 1: computeKpis(trades).total === trades.length": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551506552
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552105509
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552245019
+      }
+    ],
+    "Property 2: matched + unmatched + pendingSettlement + failed ≤ total": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551506801
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552252565
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552515902
+      }
+    ],
+    "Property 3: sum of tradeCount across DailyVolume entries === trades.length": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551507000
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552524782
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552815553
+      }
+    ],
+    "Cover empty array, single-status, multi-status, sorting for aggregation": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551507220
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552527297
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552816591
+      }
+    ],
+    "Fetch on mount, compute KPIs and daily volume, handle loading and error states": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551507571
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552824559
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552867520
+      }
+    ],
+    "Mock fetch; test loading state, success path, network error path": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551507778
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798552875470
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553061671
+      }
+    ],
+    "Run vitest and confirm all tests green before proceeding to UI": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551507976
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553067119
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553134845
+      }
+    ],
+    "Create src/index.css with CSS custom properties for all colour tokens from the design": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551508227
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553142499
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553176884
+      }
+    ],
+    "Render app name, subtitle, and last-refreshed timestamp": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551508585
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553185113
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553349789
+      }
+    ],
+    "Assert app name and subtitle render": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551508829
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553356038
+      }
+    ],
+    "Render label, value, icon, accent colour; support loading state": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551509013
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553367926
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553570163
+      }
+    ],
+    "Assert label and value render correctly": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551509339
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553576372
+      }
+    ],
+    "Render 5 KpiCards in responsive grid": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551509594
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553584238
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553761646
+      }
+    ],
+    "Assert all 5 cards render with correct values": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551509773
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553768133
+      }
+    ],
+    "Render Recharts BarChart with daily tradeCount bars and totalVolume line": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551509968
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553781013
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553929722
+      }
+    ],
+    "Assert chart container renders; assert empty state message when no data": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551510294
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553934008
+      }
+    ],
+    "Compose KpiGrid and VolumeChart; render loading/error states": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551510477
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798553945245
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798554128997
+      }
+    ],
+    "Mock useDashboardData; assert all 5 KPI cards and chart container render": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551510723
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798554134340
+      }
+    ],
+    "Render AppHeader + DashboardPage in App; ensure main.tsx mounts App": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551510931
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798554141668
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798554478389
+      }
+    ],
+    "Run vitest; confirm all tests green; verify dev server starts": [
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798551511263
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798554486453
+      },
+      {
+        "executionId": "12f6d6f5-b8d6-4497-aa03-97c01ba38079",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798555637248
+      }
+    ]
+  }
+}
