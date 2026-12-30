@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { computeKpis, aggregateDailyVolume } from '../tradeUtils';
+import { computeKpis, aggregateDailyVolume, filterTrades } from '../tradeUtils';
 import type { Trade } from '../../types/trade';
 
 // ---------------------------------------------------------------------------
@@ -350,5 +350,68 @@ describe('aggregateDailyVolume', () => {
     const mar02 = result.find(d => d.date === '2024-03-02')!;
     expect(mar01.totalVolume).toBe(300_000);
     expect(mar02.totalVolume).toBe(50_000);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// filterTrades
+// ---------------------------------------------------------------------------
+
+describe('filterTrades', () => {
+  const trades: Trade[] = [
+    makeTrade({ tradeRef: 'TF-00001', instrument: 'AAPL', counterparty: 'Alpha Bank', status: 'Matched' }),
+    makeTrade({ tradeRef: 'TF-00002', instrument: 'EURUSD', counterparty: 'Beta Corp', status: 'Unmatched' }),
+    makeTrade({ tradeRef: 'TF-00003', instrument: 'TSLA', counterparty: 'Gamma Fund', status: 'Matched' }),
+    makeTrade({ tradeRef: 'TF-00004', instrument: 'GBPJPY', counterparty: 'Delta Inc', status: 'Failed' }),
+    makeTrade({ tradeRef: 'TF-00005', instrument: 'AMZN', counterparty: 'Epsilon Ltd', status: 'Pending Settlement' }),
+  ];
+
+  it('returns all trades when statusFilter is All and search is empty', () => {
+    expect(filterTrades(trades, 'All', '')).toHaveLength(5);
+  });
+
+  it('filters by status correctly — only Matched trades returned', () => {
+    const result = filterTrades(trades, 'Matched', '');
+    expect(result).toHaveLength(2);
+    expect(result.every(t => t.status === 'Matched')).toBe(true);
+  });
+
+  it('All with empty search returns input array unchanged', () => {
+    const result = filterTrades(trades, 'All', '');
+    expect(result).toEqual(trades);
+  });
+
+  it('case-insensitive search on tradeRef matches', () => {
+    const result = filterTrades(trades, 'All', 'tf-00003');
+    expect(result).toHaveLength(1);
+    expect(result[0].tradeRef).toBe('TF-00003');
+  });
+
+  it('case-insensitive search on instrument matches', () => {
+    const result = filterTrades(trades, 'All', 'eurusd');
+    expect(result).toHaveLength(1);
+    expect(result[0].instrument).toBe('EURUSD');
+  });
+
+  it('case-insensitive search on counterparty matches', () => {
+    const result = filterTrades(trades, 'All', 'GAMMA');
+    expect(result).toHaveLength(1);
+    expect(result[0].counterparty).toBe('Gamma Fund');
+  });
+
+  it('non-matching search returns empty array', () => {
+    expect(filterTrades(trades, 'All', 'zzznomatch')).toHaveLength(0);
+  });
+
+  it('combined: status filter and search applied together', () => {
+    // 'Matched' status and instrument containing 'aapl'
+    const result = filterTrades(trades, 'Matched', 'aapl');
+    expect(result).toHaveLength(1);
+    expect(result[0].tradeRef).toBe('TF-00001');
+  });
+
+  it('empty input array returns empty array', () => {
+    expect(filterTrades([], 'All', '')).toEqual([]);
+    expect(filterTrades([], 'Matched', 'aapl')).toEqual([]);
   });
 });

@@ -32,3 +32,13 @@ export interface DailyVolume {
   tradeCount: number;
   totalVolume: number; // sum of notionalValue
 }
+
+export type SortKey =
+  | 'tradeRef'
+  | 'instrument'
+  | 'assetClass'
+  | 'counterparty'
+  | 'notionalValue'
+  | 'tradeDate'
+  | 'settlementDate'
+  | 'status';

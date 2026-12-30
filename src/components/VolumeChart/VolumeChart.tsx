@@ -23,7 +23,7 @@ export function VolumeChart({ data, loading }: VolumeChartProps) {
       return <div className={styles.skeleton} aria-label="Loading chart" />;
     }
 
-    if (data.length === 0) {
+    if (data.length === 0) {  
       return <p className={styles.empty}>No trade data available</p>;
     }
 

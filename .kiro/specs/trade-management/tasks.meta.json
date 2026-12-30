@@ -1,0 +1,192 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Extend seed script to 230 trades": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641173787
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641187710
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641323072
+      }
+    ],
+    "2. Add `SortKey` type to `src/types/trade.ts`": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641173975
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641189684
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641323599
+      }
+    ],
+    "3. Add `filterTrades` to `src/utils/tradeUtils.ts`": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641174136
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641332483
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641433630
+      }
+    ],
+    "4. Implement `useTradeTable` hook": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641174449
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641444135
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641562174
+      }
+    ],
+    "5. Build `StatusBadge` component (inline in `TradeTable`)": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641174606
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641570428
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641916594
+      }
+    ],
+    "6. Build `TradeTable` component": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641174754
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641943171
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642197290
+      }
+    ],
+    "7. Build `TradeTableToolbar` component": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641174953
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641578172
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641917814
+      }
+    ],
+    "8. Build `TablePagination` component": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641175103
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641586076
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641918407
+      }
+    ],
+    "9. Build `TradeManagementPage`": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641175259
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642211416
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642326804
+      }
+    ],
+    "10. Add navigation to `AppHeader` and `App.tsx`": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641175626
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642344654
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642460871
+      }
+    ],
+    "11. Final checkpoint — run all tests and verify build": [
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798641175970
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642466952
+      },
+      {
+        "executionId": "3e6cc2f7-1e35-425e-90c3-bb40a9454e20",
+        "chatSessionId": "sess_4be92654-b678-4bc2-b678-941b768d557e",
+        "timestamp": 1798642595818
+      }
+    ]
+  }
+}

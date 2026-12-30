@@ -9,14 +9,14 @@ const __dirname = path.dirname(__filename);
 
 // ── Constants ────────────────────────────────────────────────────────────────
 
-const TOTAL = 180;
+const TOTAL = 230;
 
 const STATUS_DISTRIBUTION: Array<{ status: TradeStatus; count: number }> = [
-  { status: 'Matched',            count: 72 },
-  { status: 'Unmatched',          count: 36 },
-  { status: 'Pending Settlement', count: 36 },
-  { status: 'Received',           count: 18 },
-  { status: 'Failed',             count: 18 },
+  { status: 'Matched',            count: 92 },
+  { status: 'Unmatched',          count: 46 },
+  { status: 'Pending Settlement', count: 46 },
+  { status: 'Received',           count: 23 },
+  { status: 'Failed',             count: 23 },
 ];
 
 const COUNTERPARTIES = [
@@ -42,6 +42,18 @@ const INSTRUMENTS = [
   'SPX500',
   'GOLD',
 ];
+
+const INSTRUMENTS_2 = [
+  'MSFT',
+  'BTC/USD',
+  'JP5Y',
+  'AUD/CAD',
+  'NVDA',
+  'NIKKEI',
+  'SILVER',
+];
+
+const ALL_INSTRUMENTS = [...INSTRUMENTS, ...INSTRUMENTS_2];
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -131,7 +143,7 @@ function generateTrades(): Trade[] {
       tradeRef: `TF-${String(i + 1).padStart(5, '0')}`,
       status: statusSequence[i],
       counterparty: pick(COUNTERPARTIES, i),
-      instrument: pick(INSTRUMENTS, i),
+      instrument: pick(ALL_INSTRUMENTS, i),
       assetClass: pick(ASSET_CLASSES, i),
       notionalValue: randInt(100_000, 10_000_000),
       currency: 'USD',

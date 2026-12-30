@@ -1,4 +1,4 @@
-import type { Trade, KpiCounts, DailyVolume } from '../types/trade';
+import type { Trade, TradeStatus, KpiCounts, DailyVolume } from '../types/trade';
 
 export function computeKpis(trades: Trade[]): KpiCounts {
   return {
@@ -26,4 +26,27 @@ export function aggregateDailyVolume(trades: Trade[]): DailyVolume[] {
   return Array.from(map.entries())
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([date, { tradeCount, totalVolume }]) => ({ date, tradeCount, totalVolume }));
+}
+
+export function filterTrades(
+  trades: Trade[],
+  statusFilter: TradeStatus | 'All',
+  search: string
+): Trade[] {
+  let result = trades;
+
+  if (statusFilter !== 'All') {
+    result = result.filter(t => t.status === statusFilter);
+  }
+
+  if (search.trim() !== '') {
+    const q = search.toLowerCase();
+    result = result.filter(t =>
+      t.tradeRef.toLowerCase().includes(q) ||
+      t.instrument.toLowerCase().includes(q) ||
+      t.counterparty.toLowerCase().includes(q)
+    );
+  }
+
+  return result;
 }

@@ -1,8 +1,8 @@
 /**
- * Validates: Requirements 4.2, 4.4
+ * Validates: Requirements 4.2, 4.4, 8.1, 8.2
  *
  * Reads the already-seeded db.json and asserts:
- *   1. trades array has exactly 180 entries (≤ 200)
+ *   1. trades array has exactly 230 entries
  *   2. All five statuses are present
  *   3. At least 14 distinct calendar days appear in tradeDate fields (≥ 7 per requirement)
  */
@@ -26,9 +26,8 @@ const ALL_STATUSES = [
 ] as const;
 
 describe('db.json seed data', () => {
-  it('has exactly 180 trades (≤ 200)', () => {
-    expect(trades.length).toBe(180);
-    expect(trades.length).toBeLessThanOrEqual(200);
+  it('has exactly 230 trades', () => {
+    expect(trades.length).toBe(230);
   });
 
   it('contains all five trade statuses', () => {
