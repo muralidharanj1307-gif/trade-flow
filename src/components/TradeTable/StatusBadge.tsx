@@ -16,6 +16,7 @@ export function StatusBadge({ status }: StatusBadgeProps) {
   const token = ACCENT_MAP[status];
   return (
     <span
+      data-testid="status-badge"
       style={{
         display: 'inline-block',
         padding: '2px 10px',

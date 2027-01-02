@@ -32,7 +32,7 @@ export function KpiCard({ label, value, icon, accent, loading = false }: KpiCard
         </>
       ) : (
         <>
-          <div className={styles.value}>{value.toLocaleString()}</div>
+          <div className={styles.value} data-testid={`kpi-value-${label.toLowerCase().replace(/\s+/g, '-')}`}>{value.toLocaleString()}</div>
           <div className={styles.label}>{label}</div>
         </>
       )}

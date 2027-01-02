@@ -79,7 +79,7 @@ export function TradeTable({ rows, loading, error, sortKey, sortDir, onSort }: T
             </tr>
           )}
           {!loading && !error && rows.map(trade => (
-            <tr key={trade.id} className={styles.row}>
+            <tr key={trade.id} className={styles.row} data-testid="trade-row">
               {COLUMNS.map((col, i) => (
                 <td key={i} className={styles.td}>
                   {col.render(trade)}
